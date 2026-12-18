@@ -389,6 +389,9 @@ transition: 0.9s;
 .rating-body{
     margin-top: 20px;
 }
+.clear{
+    clear: both;
+}
 .rating-left{
     float: left;
     margin-top: 20px;
